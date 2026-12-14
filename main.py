@@ -2,7 +2,8 @@
 # A tiny earnest kitchen robot, dusted in flour, hoists its first
 # hilariously lopsided sourdough overhead like a trophy. Drawn with
 # the Python standard library only (raw RGB buffer -> PNG via zlib),
-# rendered at 2x and box-downscaled for smooth edges.
+# rendered at 2x and box-downscaled for smooth edges. The loaf is
+# deliberately lopsided: one proud bulge, one shy slope, a flag on top.
 import math
 import os
 import struct
@@ -256,6 +257,7 @@ def write_png(path, rgb):
         f.write(png)
 
 def main():
+    # Scene first, banner last so the lettering sits clean on the counter.
     scene()
     banner()
     out = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
